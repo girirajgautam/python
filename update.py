@@ -1,0 +1,17 @@
+set={1,2,3,4,5}
+tup={4,5,6,7,8,9,10}
+c=set+tup
+print(c)
+set.update(tup)
+print(set.pop())
+print(set.pop())
+print(set.pop())
+set.pop()
+set.pop()
+set.pop()
+set.pop()
+print(set)
+set.clear()
+print(set)
+set.discard(10)
+print(set)
